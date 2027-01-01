@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2027 — From Mukul Sharma</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Royal Serif, Calligraphy, Handwritten & Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Serif+Devanagari:wght@600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --ivory: #FAF6EE;
+            --ivory-warm: #F3EADC;
+            --maroon: #6B1D2A;
+            --maroon-dark: #4D121D;
+            --maroon-light: #8E2C3E;
+            --gold: #C59B27;
+            --gold-light: #EAD17C;
+            --gold-dark: #9B7514;
+            --ink: #3E2226;
+            --ink-muted: #704E53;
+        }
+
+        body {
+            font-family: 'Lora', serif;
+            color: var(--ink);
+            background: radial-gradient(circle at 50% 35%, #FFFDF9 0%, #F7EAE4 52%, #EBD6CF 100%);
+            min-height: 100vh;
+            margin: 0;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .font-script { font-family: 'Dancing Script', cursive; }
+        .font-hand { font-family: 'Caveat', cursive; }
+        .font-serif-display { font-family: 'Playfair Display', serif; }
+        .font-sanskrit { font-family: 'Noto Serif Devanagari', serif; }
+
+        /* Royal Ivory Textured Cardstock (Smooth, no ruling lines) */
+        .ivory-paper {
+            background-color: var(--ivory);
+            background-image:
+                radial-gradient(rgba(197, 155, 39, 0.06) 1px, transparent 0),
+                radial-gradient(rgba(107, 29, 42, 0.04) 1px, transparent 0),
+                linear-gradient(135deg, rgba(255,255,255,0.65) 0%, rgba(243,234,220,0.45) 100%);
+            background-size: 20px 20px, 14px 14px, 100% 100%;
+            background-position: 0 0, 7px 7px, 0 0;
+        }
+
+        /* Antique Gold Foil Typography */
+        .gold-foil {
+            background: linear-gradient(135deg, #9B7514 0%, #F2DC8C 35%, #C59B27 65%, #8A6510 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .gold-star-sticker {
+            filter: drop-shadow(0 2px 3px rgba(155, 117, 20, 0.35));
+        }
+
+        .washi-tape-gold {
+            background-color: rgba(197, 155, 39, 0.32);
+            background-image: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 5px,
+                rgba(255, 255, 255, 0.45) 5px,
+                rgba(255, 255, 255, 0.45) 10px
+            );
+            border-left: 2px dotted rgba(255,255,255,0.8);
+            border-right: 2px dotted rgba(255,255,255,0.8);
+            box-shadow: 0 1px 4px rgba(107, 29, 42, 0.14);
+        }
+
+        /* Horizontal Satin Maroon Ribbon */
+        .ribbon-band {
+            background: linear-gradient(180deg, #4D121D 0%, #8E2C3E 22%, #6B1D2A 50%, #8E2C3E 78%, #4D121D 100%);
+            box-shadow: 0 4px 14px rgba(77, 18, 29, 0.35), inset 0 0 4px rgba(234, 209, 124, 0.38);
+            transition: transform 0.8s cubic-bezier(0.32, 0, 0.25, 1), opacity 0.65s ease;
+        }
+
+        .ribbon-band.is-untied {
+            opacity: 0;
+            transform: scaleX(1.08) translateY(-10px);
+            pointer-events: none;
+        }
+
+        .ribbon-bow-btn {
+            filter: drop-shadow(0 6px 10px rgba(77, 18, 29, 0.42));
+            transition: transform 0.25s ease, opacity 0.45s ease;
+        }
+
+        .ribbon-bow-btn:hover { transform: scale(1.08); }
+        .ribbon-bow-btn:active { transform: scale(0.95); }
+
+        /* 3D Perspective Stage */
+        .scene {
+            perspective: 2200px;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 1.25rem 0.5rem;
+            overflow: hidden;
+        }
+
+        .book-scaler {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transform-origin: center center;
+            transition: transform 0.35s ease-out;
+        }
+
+        .book {
+            position: relative;
+            width: 410px;
+            height: 520px;
+            transition: width 0.75s cubic-bezier(0.25, 1, 0.35, 1), transform 0.25s ease-out;
+            transform-style: preserve-3d;
+            flex-shrink: 0;
+        }
+
+        .book.is-open {
+            width: 820px;
+        }
+
+        /* Strictly Parallel Side-by-Side Horizontal Spread */
+        .inside-spread {
+            position: absolute;
+            inset: 0;
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.45s ease 0.15s;
+            z-index: 1;
+            transform-style: preserve-3d;
+        }
+
+        .book.is-open .inside-spread {
+            opacity: 1;
+            pointer-events: auto;
+        }
+
+        .left-page {
+            position: relative;
+            width: 50%;
+            height: 100%;
+            flex-shrink: 0;
+            border-radius: 14px 2px 2px 14px;
+            border-right: 1px solid rgba(107, 29, 42, 0.28);
+            box-shadow:
+                inset -24px 0 30px rgba(107, 29, 42, 0.14),
+                -10px 22px 42px rgba(107, 29, 42, 0.16);
+            transform-origin: right center;
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .book:not(.is-open) .left-page {
+            transform: rotateY(22deg);
+        }
+
+        .right-page {
+            position: relative;
+            width: 50%;
+            height: 100%;
+            flex-shrink: 0;
+            border-radius: 2px 14px 14px 2px;
+            border-left: 1px solid rgba(107, 29, 42, 0.22);
+            box-shadow:
+                inset 24px 0 30px rgba(107, 29, 42, 0.14),
+                10px 22px 42px rgba(107, 29, 42, 0.16);
+        }
+
+        /* Smooth 3D Hinged Front Cover */
+        .cover-leaf {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 410px;
+            height: 520px;
+            transform-origin: left center;
+            transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease 0.25s;
+            z-index: 10;
+            cursor: pointer;
+            transform-style: preserve-3d;
+        }
+
+        .book.is-open .cover-leaf {
+            transform: rotateY(-120deg) scale(0.95);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .face {
+            position: absolute;
+            inset: 0;
+            border-radius: 5px 14px 14px 5px;
+            box-shadow: 0 22px 48px rgba(107, 29, 42, 0.18), 0 4px 14px rgba(107, 29, 42, 0.10);
+        }
+
+        .face-front {
+            border-left: 8px solid var(--maroon);
+            overflow: hidden;
+        }
+
+        @keyframes softPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 2px 8px rgba(107, 29, 42, 0.14); }
+            50% { transform: scale(1.05); box-shadow: 0 5px 16px rgba(197, 155, 39, 0.35); }
+        }
+        .pulse-cue {
+            animation: softPulse 2.2s infinite ease-in-out;
+        }
+
+        /* 5-HEART WATERFALL PULL-STRIP */
+        .waterfall-track {
+            position: relative;
+            width: 100%;
+            height: 315px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .velvet-spine {
+            position: absolute;
+            top: 8px;
+            bottom: 42px;
+            width: 82px;
+            background: linear-gradient(180deg, #4D121D 0%, #6B1D2A 50%, #4D121D 100%);
+            border-radius: 8px;
+            box-shadow: inset 0 2px 6px rgba(0,0,0,0.3), 0 4px 10px rgba(77, 18, 29, 0.25);
+            border: 1px solid rgba(197, 155, 39, 0.45);
+        }
+
+        .waterfall-item {
+            position: relative;
+            width: 100%;
+            max-width: 248px;
+            height: 52px;
+            margin-bottom: 4px;
+            perspective: 700px;
+            cursor: pointer;
+            z-index: 2;
+        }
+
+        .waterfall-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transform-style: preserve-3d;
+            transition: transform 0.65s cubic-bezier(0.34, 1.35, 0.5, 1);
+            transform-origin: top center;
+        }
+
+        .waterfall-item.is-flipped .waterfall-card-inner {
+            transform: rotateX(180deg);
+        }
+
+        .wf-face {
+            position: absolute;
+            inset: 0;
+            backface-visibility: hidden;
+            -webkit-backface-visibility: hidden;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 12px;
+            box-shadow: 0 3px 8px rgba(77, 18, 29, 0.16);
+        }
+
+        .wf-front {
+            background: #FFFBF5;
+            border: 1.5px solid rgba(197, 155, 39, 0.55);
+            gap: 8px;
+        }
+
+        .wf-back {
+            transform: rotateX(180deg);
+            background: linear-gradient(135deg, #FFFDF9 0%, #F7EDE0 100%);
+            border: 1.5px solid #C59B27;
+            text-align: center;
+            box-shadow: 0 4px 12px rgba(107, 29, 42, 0.18);
+        }
+
+        #ambientCanvas {
+            position: fixed;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 45;
+        }
+
+        /* 3D GIFT BOX INTRO */
+        #giftStage {
+            position: fixed;
+            inset: 0;
+            z-index: 60;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(circle at 50% 40%, #FFFDF9 0%, #F7EAE4 55%, #EBD6CF 100%);
+            transition: opacity 0.65s ease, visibility 0.65s ease;
+        }
+
+        #giftStage.is-hidden {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        @keyframes giftDropIn {
+            0% { transform: translateY(-120vh) rotate(-6deg); opacity: 0; }
+            65% { transform: translateY(18px) rotate(2deg); opacity: 1; }
+            82% { transform: translateY(-8px) rotate(-1deg); }
+            100% { transform: translateY(0) rotate(0deg); }
+        }
+
+        @keyframes giftGentleFloat {
+            0%, 100% { transform: translateY(0) rotateY(0deg); }
+            50% { transform: translateY(-7px) rotateY(6deg); }
+        }
+
+        .gift-box-wrap {
+            position: relative;
+            width: 210px;
+            height: 190px;
+            cursor: pointer;
+            animation: giftDropIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            filter: drop-shadow(0 24px 32px rgba(77, 18, 29, 0.24));
+            perspective: 900px;
+        }
+
+        .gift-box-wrap:hover .gift-float {
+            animation: giftGentleFloat 2s infinite ease-in-out;
+        }
+
+        .gift-base {
+            position: absolute;
+            bottom: 0;
+            left: 15px;
+            width: 180px;
+            height: 132px;
+            border-radius: 6px 6px 12px 12px;
+            background: linear-gradient(135deg, #7D2332 0%, #581521 55%, #440F19 100%);
+            border: 2px solid rgba(234, 209, 124, 0.45);
+            overflow: hidden;
+            box-shadow: inset 0 10px 20px rgba(0, 0, 0, 0.28);
+        }
+
+        .gift-base-ribbon-v {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 30px;
+            transform: translateX(-50%);
+            background: linear-gradient(90deg, #9B7514 0%, #F2DC8C 30%, #C59B27 60%, #8A6510 100%);
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.25);
+        }
+
+        .gift-base-ribbon-h {
+            position: absolute;
+            left: 0;
+            right: 0;
+            top: 52%;
+            height: 22px;
+            transform: translateY(-50%);
+            background: linear-gradient(180deg, #9B7514 0%, #F2DC8C 35%, #C59B27 65%, #8A6510 100%);
+            opacity: 0.92;
+        }
+
+        .gift-lid {
+            position: absolute;
+            top: 22px;
+            left: 6px;
+            width: 198px;
+            height: 44px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #8E2C3E 0%, #6B1D2A 60%, #4D121D 100%);
+            border: 2px solid rgba(234, 209, 124, 0.55);
+            box-shadow: 0 10px 18px rgba(0, 0, 0, 0.28);
+            transition: transform 0.75s cubic-bezier(0.34, 1.4, 0.5, 1), opacity 0.55s ease;
+            transform-origin: left bottom;
+            z-index: 3;
+        }
+
+        .gift-lid-ribbon {
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 32px;
+            transform: translateX(-50%);
+            background: linear-gradient(90deg, #9B7514 0%, #F2DC8C 35%, #C59B27 65%, #8A6510 100%);
+        }
+
+        .gift-box-wrap.is-opened .gift-lid {
+            transform: translate(-55px, -135px) rotate(-38deg) scale(0.92);
+            opacity: 0;
+        }
+
+        .gift-bow {
+            position: absolute;
+            top: -30px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 108px;
+            height: 52px;
+            z-index: 4;
+            pointer-events: none;
+        }
+
+        .treat-particle {
+            position: fixed;
+            font-size: 28px;
+            pointer-events: none;
+            z-index: 65;
+            will-change: transform, opacity;
+            filter: drop-shadow(0 6px 8px rgba(77, 18, 29, 0.25));
+        }
+
+        .modal-backdrop {
+            background: rgba(77, 18, 29, 0.42);
+            backdrop-filter: blur(4px);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 3D GIFT BOX INTRO STAGE -->
+    <div id="giftStage">
+        <div class="text-center mb-8 px-4">
+            <p class="text-[11px] font-bold tracking-[0.26em] uppercase text-[#C59B27]">✦ Handmade For You ✦</p>
+            <h2 class="font-script text-4xl sm:text-5xl text-[#6B1D2A] mt-1 drop-shadow-sm">
+                A Little New Year Gift
+            </h2>
+            <p class="font-hand text-xl text-[#704E53] mt-1">
+                From <span class="font-bold text-[#6B1D2A]">Mukul Sharma</span>
+            </p>
+        </div>
+
+        <div id="giftBoxWrap" class="gift-box-wrap" onclick="openGiftBox()">
+            <div class="gift-float w-full h-full relative">
+                <div class="gift-lid">
+                    <div class="gift-lid-ribbon"></div>
+                    <svg class="gift-bow" viewBox="0 0 120 60" fill="none">
+                        <path d="M58 40 C30 2, 4 14, 10 36 C14 52, 42 48, 58 42 Z" fill="#D4AF37" stroke="#8A6510" stroke-width="1.5"/>
+                        <path d="M62 40 C90 2, 116 14, 110 36 C106 52, 78 48, 62 42 Z" fill="#D4AF37" stroke="#8A6510" stroke-width="1.5"/>
+                        <path d="M56 38 C34 16, 18 22, 20 34 C22 42, 42 42, 56 40 Z" fill="#F2DC8C" opacity="0.65"/>
+                        <path d="M64 38 C86 16, 102 22, 100 34 C98 42, 78 42, 64 40 Z" fill="#F2DC8C" opacity="0.65"/>
+                        <rect x="49" y="29" width="22" height="20" rx="6" fill="#C59B27" stroke="#8A6510" stroke-width="1.5"/>
+                    </svg>
+                </div>
+
+                <div class="gift-base">
+                    <div class="gift-base-ribbon-v"></div>
+                    <div class="gift-base-ribbon-h"></div>
+                </div>
+            </div>
+        </div>
+
+        <button onclick="openGiftBox()"
+            class="pulse-cue mt-10 bg-[#6B1D2A] hover:bg-[#551520] text-[#FAF6EE] border border-[#C59B27] text-xs font-bold tracking-[0.2em] uppercase px-6 py-3 rounded-full shadow-xl transition-transform active:scale-95">
+            Tap Gift Box to Unwrap 🎁
+        </button>
+    </div>
+
+    <canvas id="ambientCanvas"></canvas>
+
+    <!-- Top Floating Close Card Button -->
+    <div id="topControls" class="fixed top-4 z-40 opacity-0 pointer-events-none transition-opacity duration-500">
+        <button onclick="closeCard(event)"
+            class="bg-[#FAF6EE]/95 hover:bg-white text-[#6B1D2A] text-xs font-semibold tracking-wider uppercase px-5 py-2.5 rounded-full shadow-lg border border-[#C59B27]/65 flex items-center gap-2 transition-transform active:scale-95">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            </svg>
+            Close Card
+        </button>
+    </div>
+
+    <!-- Main 3D Foldable Card Stage -->
+    <main class="scene relative z-10">
+        <div id="bookScaler" class="book-scaler">
+            <div id="book" class="book">
+
+                <!-- FRONT COVER -->
+                <div id="coverLeaf" class="cover-leaf" onclick="handleCoverClick(event)">
+                    <div class="face face-front ivory-paper p-3 flex flex-col justify-between relative">
+                        <div class="w-full h-full border-[3px] border-[#6B1D2A] rounded-lg p-1.5 relative flex flex-col">
+                            <div class="w-full h-full border border-[#C59B27] rounded-md px-4 py-5 flex flex-col items-center justify-between text-center relative overflow-hidden">
+
+                                <svg class="absolute top-0 left-0 w-16 h-16 pointer-events-none" viewBox="0 0 80 80" fill="none">
+                                    <path d="M4 72 C10 38, 34 12, 72 6" stroke="#C59B27" stroke-width="1.3"/>
+                                    <circle cx="18" cy="18" r="8" fill="#6B1D2A" opacity="0.9"/>
+                                    <circle cx="18" cy="18" r="4.5" fill="#9E2A3B"/>
+                                    <circle cx="32" cy="12" r="4.5" fill="#D9822B" opacity="0.9"/>
+                                    <ellipse cx="12" cy="34" rx="8" ry="3.5" transform="rotate(-38 12 34)" fill="#587058" opacity="0.8"/>
+                                    <ellipse cx="42" cy="14" rx="7" ry="3" transform="rotate(-12 42 14)" fill="#587058" opacity="0.8"/>
+                                </svg>
+                                <svg class="absolute top-0 right-0 w-16 h-16 scale-x-[-1] pointer-events-none" viewBox="0 0 80 80" fill="none">
+                                    <path d="M4 72 C10 38, 34 12, 72 6" stroke="#C59B27" stroke-width="1.3"/>
+                                    <circle cx="18" cy="18" r="8" fill="#6B1D2A" opacity="0.9"/>
+                                    <circle cx="18" cy="18" r="4.5" fill="#9E2A3B"/>
+                                    <circle cx="32" cy="12" r="4.5" fill="#D9822B" opacity="0.9"/>
+                                    <ellipse cx="12" cy="34" rx="8" ry="3.5" transform="rotate(-38 12 34)" fill="#587058" opacity="0.8"/>
+                                    <ellipse cx="42" cy="14" rx="7" ry="3" transform="rotate(-12 42 14)" fill="#587058" opacity="0.8"/>
+                                </svg>
+                                <svg class="absolute bottom-0 left-0 w-14 h-14 scale-y-[-1] pointer-events-none" viewBox="0 0 80 80" fill="none">
+                                    <path d="M4 66 C12 36, 32 16, 66 8" stroke="#C59B27" stroke-width="1.2"/>
+                                    <circle cx="18" cy="18" r="6.5" fill="#6B1D2A" opacity="0.85"/>
+                                    <circle cx="30" cy="13" r="4" fill="#D9822B" opacity="0.85"/>
+                                    <ellipse cx="13" cy="31" rx="7" ry="3" transform="rotate(-35 13 31)" fill="#587058" opacity="0.75"/>
+                                </svg>
+                                <svg class="absolute bottom-0 right-0 w-14 h-14 scale-[-1] pointer-events-none" viewBox="0 0 80 80" fill="none">
+                                    <path d="M4 66 C12 36, 32 16, 66 8" stroke="#C59B27" stroke-width="1.2"/>
+                                    <circle cx="18" cy="18" r="6.5" fill="#6B1D2A" opacity="0.85"/>
+                                    <circle cx="30" cy="13" r="4" fill="#D9822B" opacity="0.85"/>
+                                    <ellipse cx="13" cy="31" rx="7" ry="3" transform="rotate(-35 13 31)" fill="#587058" opacity="0.75"/>
+                                </svg>
+
+                                <div class="mt-2 z-10">
+                                    <span class="text-[10px] tracking-[0.26em] uppercase text-[#C59B27] font-bold">✦ For ✦</span>
+                                    <p id="coverRecipient" class="font-hand text-2xl text-[#6B1D2A] font-bold leading-tight mt-0.5">
+                                        Dear Friend &amp; Family
+                                    </p>
+                                </div>
+
+                                <div class="flex flex-col items-center z-10 my-1">
+                                    <div class="px-5 py-1 border border-[#C59B27]/85 bg-[#FAF6EE]/95 rounded-sm shadow-sm mb-2">
+                                        <span class="gold-foil font-serif-display font-bold text-3xl tracking-[0.24em]">2027</span>
+                                    </div>
+
+                                    <div class="flex items-center gap-2 text-[#C59B27] mb-1">
+                                        <span class="w-8 h-[1px] bg-[#C59B27]"></span>
+                                        <svg class="w-3.5 h-3.5 gold-star-sticker" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>
+                                        <span class="w-8 h-[1px] bg-[#C59B27]"></span>
+                                    </div>
+
+                                    <h1 class="font-script text-[44px] leading-[1.02] text-[#6B1D2A] drop-shadow-sm">
+                                        Happy<br>New Year
+                                    </h1>
+
+                                    <div class="mt-2.5 px-3 py-1.5 border-y border-[#C59B27]/50 bg-[#6B1D2A]/[0.03] rounded-sm">
+                                        <p class="font-sanskrit text-xl font-bold text-[#6B1D2A] tracking-wide leading-tight">
+                                            शुभ नववर्षम्!
+                                        </p>
+                                        <p class="text-[10.5px] italic text-[#704E53] mt-0.5 tracking-wide">
+                                            Wishing you an auspicious New Year
+                                        </p>
+                                    </div>
+                                </div>
+
+                                <div class="z-10 flex flex-col items-center gap-2.5 w-full mb-1">
+                                    <div class="bg-[#6B1D2A]/5 border border-[#C59B27]/55 px-3.5 py-1.5 rounded-sm">
+                                        <p class="font-hand text-[19px] text-[#3E2226] leading-none">
+                                            With warm wishes from <span id="coverSender" class="font-bold text-[#6B1D2A]">Mukul Sharma</span>
+                                        </p>
+                                    </div>
+
+                                    <div id="openPrompt" class="opacity-0 pointer-events-none transition-opacity duration-500 pulse-cue inline-flex items-center gap-1.5 text-[11px] font-bold tracking-wider uppercase text-[#FAF6EE] bg-[#6B1D2A] border border-[#C59B27] px-4 py-1.5 rounded-full">
+                                        <span>Tap to Open Card</span>
+                                        <span class="text-sm leading-none">↗</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- SATIN MAROON HORIZONTAL RIBBON -->
+                        <div id="ribbonOverlay" class="absolute inset-0 z-30 flex items-center justify-center ribbon-band-wrapper">
+                            <div id="ribbonBand" class="ribbon-band absolute inset-x-0 h-10 top-1/2 -translate-y-1/2"></div>
+                            <button id="ribbonBowBtn" onclick="untieRibbon(event)"
+                                class="ribbon-bow-btn relative z-40 flex flex-col items-center focus:outline-none">
+                                <svg class="w-40 h-28" viewBox="0 0 180 120" fill="none">
+                                    <path d="M84 58 L54 112 L74 102 L82 114 L90 62 Z" fill="#6B1D2A" stroke="#C59B27" stroke-width="0.9"/>
+                                    <path d="M96 58 L126 112 L106 102 L98 114 L90 62 Z" fill="#581521" stroke="#C59B27" stroke-width="0.9"/>
+                                    <path d="M88 52 C56 14, 10 24, 16 54 C20 74, 58 68, 88 56 Z" fill="#7D2332" stroke="#C59B27" stroke-width="1"/>
+                                    <path d="M82 52 C54 28, 28 36, 30 52 C32 62, 58 60, 82 54 Z" fill="#4D121D" opacity="0.55"/>
+                                    <path d="M92 52 C124 14, 170 24, 164 54 C160 74, 122 68, 92 56 Z" fill="#7D2332" stroke="#C59B27" stroke-width="1"/>
+                                    <path d="M98 52 C126 28, 152 36, 150 52 C148 62, 122 60, 98 54 Z" fill="#4D121D" opacity="0.55"/>
+                                    <rect x="77" y="38" width="26" height="28" rx="8" fill="#6B1D2A" stroke="#EAD17C" stroke-width="1.4"/>
+                                    <path d="M82 46 H98" stroke="#EAD17C" stroke-width="0.8" opacity="0.6"/>
+                                </svg>
+                                <span class="pulse-cue -mt-2 bg-[#FAF6EE] text-[#6B1D2A] border border-[#C59B27] text-[10px] font-bold tracking-widest uppercase px-3.5 py-1 rounded-full shadow-md">
+                                    Tap ribbon to untie &amp; open ↗
+                                </span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PARALLEL INSIDE SPREAD -->
+                <div class="inside-spread">
+
+                    <!-- LEFT INSIDE PAGE -->
+                    <div class="left-page ivory-paper p-3.5 flex flex-col justify-between relative overflow-hidden">
+                        <div class="w-full h-full border-2 border-[#6B1D2A]/85 rounded-md p-1 relative">
+                            <div class="w-full h-full border border-[#C59B27]/75 rounded-sm px-5 py-4 flex flex-col items-center justify-between text-center relative">
+
+                                <svg class="absolute top-3 right-3.5 w-4 h-4 text-[#C59B27] gold-star-sticker transform rotate-12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>
+                                <svg class="absolute top-12 left-4 w-3.5 h-3.5 text-[#C59B27] gold-star-sticker transform -rotate-12" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>
+
+                                <div class="text-center w-full border-b border-dashed border-[#C59B27]/55 pb-2">
+                                    <p class="font-hand text-xl font-bold text-[#6B1D2A] leading-tight">Warm Wishes</p>
+                                    <p class="text-[10px] tracking-[0.18em] uppercase text-[#704E53] mt-0.5">✦ For You in 2027 ✦</p>
+                                </div>
+
+                                <div class="my-auto px-1">
+                                    <p id="insidePoemDisplay" class="font-script text-[25px] leading-[1.68] text-[#6B1D2A] font-semibold">
+                                        “May your path ahead be bright and clear,<br>
+                                        With strength to conquer every fear.<br>
+                                        May all your goals and dreams come true,<br>
+                                        With endless blessings guiding you!”
+                                    </p>
+                                    <p id="customNoteDisplay" class="font-hand text-[17px] text-[#704E53] mt-2 leading-snug"></p>
+                                </div>
+
+                                <div class="absolute bottom-3 left-2 w-24 h-28 transform rotate-12 pointer-events-none z-10">
+                                    <div class="washi-tape-gold absolute bottom-10 left-5 w-10 h-3.5 transform -rotate-45 z-10"></div>
+                                    <svg viewBox="0 0 110 140" class="w-full h-full drop-shadow-md">
+                                        <path d="M56 128 C54 96, 52 72, 48 44" stroke="#3D5B3E" stroke-width="3.2" stroke-linecap="round"/>
+                                        <path d="M52 88 C36 86, 26 76, 28 66 C40 66, 48 76, 52 88 Z" fill="#4E7050"/>
+                                        <path d="M52 78 C66 72, 78 60, 76 50 C64 52, 56 64, 52 78 Z" fill="#3D5B3E"/>
+                                        <circle cx="48" cy="36" r="18" fill="#8B1528"/>
+                                        <path d="M32 32 C34 18, 56 16, 62 32 C66 44, 52 54, 38 48 C28 42, 28 36, 32 32 Z" fill="#A61C33"/>
+                                        <path d="M38 30 C42 22, 54 22, 56 32 C58 40, 48 44, 40 40 C36 38, 36 34, 38 30 Z" fill="#C42540"/>
+                                        <circle cx="47" cy="33" r="5" fill="#700E1E"/>
+                                    </svg>
+                                </div>
+
+                                <div class="w-full pt-2.5 border-t border-dashed border-[#C59B27]/55 flex items-center justify-end pl-20">
+                                    <div class="text-right">
+                                        <p class="font-hand text-base text-[#704E53] leading-none">Warmly,</p>
+                                        <p id="insideSender" class="font-script text-2xl font-bold text-[#6B1D2A] leading-tight">— Mukul Sharma</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT INSIDE PAGE -->
+                    <div class="right-page ivory-paper p-3.5 flex flex-col justify-between relative">
+                        <div class="text-center w-full border-b border-dashed border-[#C59B27]/55 pb-2">
+                            <p class="font-hand text-xl font-bold text-[#6B1D2A] leading-tight">
+                                Dear <span id="insideRecipient">Friend &amp; Family</span>,
+                            </p>
+                            <p class="text-[10px] tracking-[0.18em] uppercase text-[#704E53] mt-0.5">
+                                Pull the strip to unfold 5 wishes ↓
+                            </p>
+                        </div>
+
+                        <div class="waterfall-track my-1">
+                            <div class="velvet-spine"></div>
+
+                            <div class="waterfall-item" onclick="flipSingleHeart(0, event)">
+                                <div class="waterfall-card-inner">
+                                    <div class="wf-face wf-front">
+                                        <svg class="w-6 h-6 text-[#B81D3A] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                        <span class="font-hand text-lg text-[#6B1D2A] font-bold">Wish #1 — Tap to unfold</span>
+                                    </div>
+                                    <div class="wf-face wf-back">
+                                        <span class="font-script text-xl text-[#B81D3A] font-bold">“Good health &amp; peace”</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="waterfall-item" onclick="flipSingleHeart(1, event)">
+                                <div class="waterfall-card-inner">
+                                    <div class="wf-face wf-front">
+                                        <svg class="w-6 h-6 text-[#D85A7F] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                        <span class="font-hand text-lg text-[#6B1D2A] font-bold">Wish #2 — Tap to unfold</span>
+                                    </div>
+                                    <div class="wf-face wf-back">
+                                        <span class="font-script text-xl text-[#C03E65] font-bold">“A bright new start”</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="waterfall-item" onclick="flipSingleHeart(2, event)">
+                                <div class="waterfall-card-inner">
+                                    <div class="wf-face wf-front">
+                                        <svg class="w-6 h-6 text-[#D98A1C] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                        <span class="font-hand text-lg text-[#6B1D2A] font-bold">Wish #3 — Tap to unfold</span>
+                                    </div>
+                                    <div class="wf-face wf-back">
+                                        <span class="font-script text-xl text-[#B56D0B] font-bold">“Endless happiness”</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="waterfall-item" onclick="flipSingleHeart(3, event)">
+                                <div class="waterfall-card-inner">
+                                    <div class="wf-face wf-front">
+                                        <svg class="w-6 h-6 text-[#B5485D] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                        <span class="font-hand text-lg text-[#6B1D2A] font-bold">Wish #4 — Tap to unfold</span>
+                                    </div>
+                                    <div class="wf-face wf-back">
+                                        <span class="font-script text-xl text-[#9E354A] font-bold">“Every dream comes true”</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="waterfall-item" onclick="flipSingleHeart(4, event)">
+                                <div class="waterfall-card-inner">
+                                    <div class="wf-face wf-front">
+                                        <svg class="w-6 h-6 text-[#6B1D2A] flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                                        <span class="font-hand text-lg text-[#6B1D2A] font-bold">Wish #5 — Tap to unfold</span>
+                                    </div>
+                                    <div class="wf-face wf-back">
+                                        <span id="heart5Text" class="font-script text-[18px] text-[#6B1D2A] font-bold leading-tight">“Happy New Year 2027! — Mukul”</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col items-center gap-1.5 w-full z-10">
+                            <button id="pullStripBtn" onclick="pullNextHeart(event)"
+                                class="w-full max-w-[235px] bg-[#6B1D2A] hover:bg-[#551520] text-[#FAF6EE] border border-[#C59B27] text-xs font-bold tracking-[0.18em] uppercase py-2.5 rounded-full shadow-md transition-transform active:scale-95">
+                                Pull Tab ↓
+                            </button>
+                            <button id="resetStripBtn" onclick="resetStrip(event)"
+                                class="text-[11px] font-semibold text-[#6B1D2A] underline opacity-0 pointer-events-none transition-opacity duration-300">
+                                Reset Strip ↺
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Music Toggle Button (Bottom-Left) -->
+    <button id="musicToggleBtn" onclick="toggleMusic()"
+        class="fixed bottom-5 left-5 z-40 bg-[#FAF6EE]/95 hover:bg-white text-[#6B1D2A] text-xs font-semibold px-4 py-3 rounded-full shadow-xl border border-[#C59B27] flex items-center gap-2 transition-all hover:scale-105 active:scale-95">
+        <span id="musicIcon">🎵</span>
+        <span id="musicLabel">Music Off</span>
+    </button>
+
+    <!-- Floating Personalize Button (Bottom-Right) -->
+    <button onclick="openModal()"
+        class="fixed bottom-5 right-5 z-40 bg-[#6B1D2A] hover:bg-[#551520] text-[#FAF6EE] text-xs sm:text-sm font-semibold px-4 sm:px-5 py-3 rounded-full shadow-xl border border-[#C59B27] flex items-center gap-2 transition-all hover:scale-105 active:scale-95">
+        <svg class="w-4 h-4 text-[#EAD17C]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/>
+        </svg>
+        <span>Personalize Card</span>
+    </button>
+
+    <!-- Personalize & Share Modal -->
+    <div id="personalizeModal" class="fixed inset-0 z-50 modal-backdrop hidden items-center justify-center p-4">
+        <div class="bg-[#FAF6EE] border-2 border-[#C59B27] rounded-2xl shadow-2xl w-full max-w-md p-6 relative">
+            <button onclick="closeModal()" class="absolute top-4 right-4 text-[#704E53] hover:text-[#6B1D2A] p-1">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <h2 class="font-serif-display text-2xl font-bold text-[#6B1D2A]">Personalize Card</h2>
+            <p class="text-xs text-[#704E53] mt-1">Enter a friend or family member's name and copy a shareable link.</p>
+
+            <div class="space-y-4 mt-5">
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-[#6B1D2A] mb-1">To (Friend / Family Name)</label>
+                    <input id="inputRecipient" type="text" value="Friend & Family"
+                        class="w-full rounded-lg border border-[#D4C3AE] bg-white px-3.5 py-2.5 text-sm text-[#3E2226] focus:outline-none focus:ring-2 focus:ring-[#C59B27]/60">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-[#6B1D2A] mb-1">From (Your Name)</label>
+                    <input id="inputSender" type="text" value="Mukul Sharma"
+                        class="w-full rounded-lg border border-[#D4C3AE] bg-white px-3.5 py-2.5 text-sm text-[#3E2226] focus:outline-none focus:ring-2 focus:ring-[#C59B27]/60">
+                </div>
+
+                <div>
+                    <label class="block text-xs font-semibold uppercase tracking-wider text-[#6B1D2A] mb-1">Optional Short Note (under Poem)</label>
+                    <textarea id="inputNote" rows="2" placeholder="e.g., Wishing you the very best!"
+                        class="w-full rounded-lg border border-[#D4C3AE] bg-white px-3.5 py-2.5 text-sm text-[#3E2226] focus:outline-none focus:ring-2 focus:ring-[#C59B27]/60"></textarea>
+                </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-2.5 mt-6">
+                <button onclick="applyChanges()"
+                    class="flex-1 bg-[#6B1D2A] hover:bg-[#551520] text-[#FAF6EE] text-sm font-semibold py-2.5 rounded-lg transition active:scale-95">
+                    Update Card
+                </button>
+                <button onclick="copyShareLink()"
+                    class="flex-1 bg-[#F3EADC] hover:bg-[#E8DBCA] text-[#6B1D2A] border border-[#C59B27] text-sm font-semibold py-2.5 rounded-lg transition active:scale-95">
+                    Copy Share Link
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 bg-[#6B1D2A] text-[#FAF6EE] border border-[#C59B27] text-xs font-medium px-4 py-2.5 rounded-full shadow-lg opacity-0 pointer-events-none transition-opacity duration-300">
+        Link copied to clipboard!
+    </div>
+
+    <script>
+        const book = document.getElementById('book');
+        const bookScaler = document.getElementById('bookScaler');
+        const topControls = document.getElementById('topControls');
+        const ribbonBand = document.getElementById('ribbonBand');
+        const ribbonBowBtn = document.getElementById('ribbonBowBtn');
+        const ribbonOverlay = document.getElementById('ribbonOverlay');
+        const openPrompt = document.getElementById('openPrompt');
+        const modal = document.getElementById('personalizeModal');
+        const toast = document.getElementById('toast');
+        const waterfallItems = document.querySelectorAll('.waterfall-item');
+        const pullStripBtn = document.getElementById('pullStripBtn');
+        const resetStripBtn = document.getElementById('resetStripBtn');
+        const giftStage = document.getElementById('giftStage');
+        const giftBoxWrap = document.getElementById('giftBoxWrap');
+        const musicLabel = document.getElementById('musicLabel');
+        const musicIcon = document.getElementById('musicIcon');
+
+        let isGiftOpened = false;
+        let isRibbonUntied = false;
+        let isOpen = false;
+        let revealedCount = 0;
+
+        // Soft Background Music-Box Synthesizer (Web Audio API)
+        let audioCtx = null;
+        let musicPlaying = false;
+        let musicTimer = null;
+        let noteIdx = 0;
+        const melody = [523.25, 659.25, 783.99, 659.25, 880.00, 783.99, 659.25, 587.33, 659.25, 783.99, 1046.50, 783.99, 698.46, 659.25, 587.33, 523.25];
+
+        function initAudio() {
+            if (!audioCtx) {
+                const Ctx = window.AudioContext || window.webkitAudioContext;
+                if (Ctx) audioCtx = new Ctx();
+            }
+            if (audioCtx && audioCtx.state === 'suspended') audioCtx.resume();
+        }
+
+        function playTone(freq, duration = 0.55, vol = 0.04) {
+            if (!audioCtx || audioCtx.state !== 'running') return;
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+            gain.gain.setValueAtTime(0.001, audioCtx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(vol, audioCtx.currentTime + 0.03);
+            gain.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start();
+            osc.stop(audioCtx.currentTime + duration + 0.05);
+        }
+
+        function startMusic() {
+            initAudio();
+            if (musicPlaying) return;
+            musicPlaying = true;
+            musicLabel.textContent = 'Music On';
+            musicIcon.textContent = '🎶';
+            musicTimer = setInterval(() => {
+                playTone(melody[noteIdx % melody.length], 0.9, 0.03);
+                noteIdx++;
+            }, 520);
+        }
+
+        function stopMusic() {
+            musicPlaying = false;
+            musicLabel.textContent = 'Music Off';
+            musicIcon.textContent = '🎵';
+            if (musicTimer) clearInterval(musicTimer);
+        }
+
+        function toggleMusic() {
+            if (musicPlaying) stopMusic();
+            else startMusic();
+        }
+
+        // Interactive 3D mouse hover tilt on closed cover
+        document.addEventListener('pointermove', (e) => {
+            if (isOpen || !isGiftOpened || e.pointerType !== 'mouse') return;
+            const cx = window.innerWidth / 2;
+            const cy = window.innerHeight / 2;
+            const rotY = ((e.clientX - cx) / cx) * 8;
+            const rotX = -((e.clientY - cy) / cy) * 6;
+            book.style.transform = `rotateY(${rotY}deg) rotateX(${rotX}deg)`;
+        });
+
+        function openGiftBox() {
+            if (isGiftOpened) return;
+            isGiftOpened = true;
+            startMusic();
+            playTone(783.99, 0.4, 0.05);
+            giftBoxWrap.classList.add('is-opened');
+            spawnTreatsBurst(26);
+            spawnGoldSparkles(55);
+
+            setTimeout(() => {
+                giftStage.classList.add('is-hidden');
+            }, 950);
+        }
+
+        function spawnTreatsBurst(count) {
+            const treats = ['🍫', '🍪', '🍬', '🧁', '🍩', '✨', '❤️'];
+            const rect = giftBoxWrap.getBoundingClientRect();
+            const originX = rect.left + rect.width / 2;
+            const originY = rect.top + rect.height * 0.35;
+
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('div');
+                el.className = 'treat-particle';
+                el.textContent = treats[Math.floor(Math.random() * treats.length)];
+                el.style.left = `${originX}px`;
+                el.style.top = `${originY}px`;
+                document.body.appendChild(el);
+
+                const angle = (-Math.PI * 0.88) + Math.random() * (Math.PI * 0.76);
+                const distance = 120 + Math.random() * 230;
+                const tx = Math.cos(angle) * distance;
+                const ty = Math.sin(angle) * distance - (40 + Math.random() * 80);
+                const rot = (Math.random() - 0.5) * 540;
+                const scale = 0.85 + Math.random() * 0.65;
+
+                el.animate([
+                    { transform: 'translate(-50%, -50%) scale(0.4) rotate(0deg)', opacity: 1 },
+                    { transform: `translate(calc(-50% + ${tx}px), calc(-50% + ${ty}px)) scale(${scale}) rotate(${rot * 0.6}deg)`, opacity: 1, offset: 0.55 },
+                    { transform: `translate(calc(-50% + ${tx * 1.15}px), calc(-50% + ${ty + 220}px)) scale(${scale * 0.9}) rotate(${rot}deg)`, opacity: 0 }
+                ], {
+                    duration: 1200 + Math.random() * 550,
+                    easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+                    fill: 'forwards'
+                }).onfinish = () => el.remove();
+            }
+        }
+
+        function updateScale() {
+            const vw = window.innerWidth;
+            const vh = window.innerHeight;
+            const targetW = isOpen ? 850 : 440;
+            const targetH = 580;
+            const scale = Math.min(1, (vw - 24) / targetW, (vh - 95) / targetH);
+            bookScaler.style.transform = `scale(${Math.max(0.36, scale)})`;
+        }
+
+        function untieRibbon(e) {
+            if (e) e.stopPropagation();
+            if (isRibbonUntied) return;
+            isRibbonUntied = true;
+            ribbonOverlay.style.pointerEvents = 'none';
+            ribbonBand.classList.add('is-untied');
+            ribbonBowBtn.style.opacity = '0';
+            ribbonBowBtn.style.transform = 'scale(0.85) translateY(-20px)';
+            openPrompt.classList.remove('opacity-0', 'pointer-events-none');
+            initAudio();
+            playTone(659.25, 0.35, 0.045);
+            spawnGoldSparkles(28);
+        }
+
+        function handleCoverClick(e) {
+            if (e) e.stopPropagation();
+            if (!isRibbonUntied) {
+                untieRibbon(e);
+                return;
+            }
+            if (!isOpen) {
+                isOpen = true;
+                book.style.transform = '';
+                book.classList.add('is-open');
+                topControls.classList.remove('opacity-0', 'pointer-events-none');
+                updateScale();
+                initAudio();
+                playTone(523.25, 0.35, 0.04);
+                setTimeout(() => playTone(783.99, 0.5, 0.04), 120);
+                spawnRosePetals(20);
+                spawnGoldSparkles(42);
+            } else {
+                closeCard();
+            }
+        }
+
+        function closeCard(e) {
+            if (e) e.stopPropagation();
+            isOpen = false;
+            book.classList.remove('is-open');
+            topControls.classList.add('opacity-0', 'pointer-events-none');
+            updateScale();
+        }
+
+        function pullNextHeart(e) {
+            if (e) e.stopPropagation();
+            if (revealedCount < waterfallItems.length) {
+                waterfallItems[revealedCount].classList.add('is-flipped');
+                initAudio();
+                playTone([523.25, 587.33, 659.25, 783.99, 1046.50][revealedCount], 0.4, 0.045);
+                revealedCount++;
+                spawnGoldSparkles(12);
+                updateStripButtons();
+            }
+        }
+
+        function flipSingleHeart(index, e) {
+            if (e) e.stopPropagation();
+            const item = waterfallItems[index];
+            if (!item.classList.contains('is-flipped')) {
+                item.classList.add('is-flipped');
+                initAudio();
+                playTone([523.25, 587.33, 659.25, 783.99, 1046.50][index], 0.4, 0.045);
+                revealedCount = document.querySelectorAll('.waterfall-item.is-flipped').length;
+                spawnGoldSparkles(10);
+                updateStripButtons();
+            }
+        }
+
+        function resetStrip(e) {
+            if (e) e.stopPropagation();
+            waterfallItems.forEach(item => item.classList.remove('is-flipped'));
+            revealedCount = 0;
+            updateStripButtons();
+        }
+
+        function updateStripButtons() {
+            if (revealedCount >= waterfallItems.length) {
+                pullStripBtn.textContent = 'All 5 Wishes Revealed! ✨';
+                pullStripBtn.disabled = true;
+                pullStripBtn.classList.add('opacity-80');
+                resetStripBtn.classList.remove('opacity-0', 'pointer-events-none');
+            } else {
+                pullStripBtn.textContent = `Pull Tab (${revealedCount}/5) ↓`;
+                pullStripBtn.disabled = false;
+                pullStripBtn.classList.remove('opacity-80');
+                resetStripBtn.classList.add('opacity-0', 'pointer-events-none');
+            }
+        }
+
+        function openModal() {
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function applyChanges(shouldClose = true) {
+            const to = document.getElementById('inputRecipient').value.trim() || 'Friend & Family';
+            const from = document.getElementById('inputSender').value.trim() || 'Mukul Sharma';
+            const firstName = from.split(' ')[0];
+            const note = document.getElementById('inputNote').value.trim();
+
+            document.getElementById('coverRecipient').textContent = `Dear ${to}`;
+            document.getElementById('insideRecipient').textContent = to;
+            document.getElementById('coverSender').textContent = from;
+            document.getElementById('insideSender').textContent = `— ${from}`;
+            document.getElementById('heart5Text').textContent = `“Happy New Year 2027! — ${firstName}”`;
+            document.getElementById('customNoteDisplay').textContent = note ? `(${note})` : '';
+            document.title = `Happy New Year 2027 — From ${from}`;
+
+            if (shouldClose) {
+                closeModal();
+                showToast('Card updated!');
+            }
+        }
+
+        async function copyShareLink() {
+            applyChanges(false);
+            const url = new URL(window.location.href.split('?')[0]);
+            const to = document.getElementById('inputRecipient').value.trim();
+            const from = document.getElementById('inputSender').value.trim();
+            const note = document.getElementById('inputNote').value.trim();
+            if (to) url.searchParams.set('to', to);
+            if (from) url.searchParams.set('from', from);
+            if (note) url.searchParams.set('note', note);
+
+            const shareUrl = url.toString();
+            try {
+                if (navigator.clipboard && window.isSecureContext) {
+                    await navigator.clipboard.writeText(shareUrl);
+                    showToast('Shareable link copied!');
+                    return;
+                }
+            } catch (_) {}
+
+            const temp = document.createElement('input');
+            temp.value = shareUrl;
+            document.body.appendChild(temp);
+            temp.select();
+            try {
+                document.execCommand('copy');
+                showToast('Shareable link copied!');
+            } catch {
+                showToast('Unable to copy automatically.');
+            } finally {
+                document.body.removeChild(temp);
+            }
+        }
+
+        function loadFromURL() {
+            try {
+                const params = new URLSearchParams(window.location.search);
+                if (params.has('to')) document.getElementById('inputRecipient').value = params.get('to');
+                if (params.has('from')) document.getElementById('inputSender').value = params.get('from');
+                if (params.has('note')) document.getElementById('inputNote').value = params.get('note');
+                if (params.has('to') || params.has('from') || params.has('note')) applyChanges(false);
+            } catch (e) {}
+        }
+
+        let toastTimer;
+        function showToast(msg) {
+            toast.textContent = msg;
+            toast.classList.remove('opacity-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => toast.classList.add('opacity-0'), 2500);
+        }
+
+        const canvas = document.getElementById('ambientCanvas');
+        const ctx = canvas.getContext('2d');
+        let sparkles = [];
+        let petals = [];
+        let bokeh = [];
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+
+        function initBokeh() {
+            bokeh = [];
+            for (let i = 0; i < 18; i++) {
+                bokeh.push({
+                    x: Math.random() * window.innerWidth,
+                    y: Math.random() * window.innerHeight,
+                    r: 8 + Math.random() * 24,
+                    vy: -0.15 - Math.random() * 0.25,
+                    alpha: 0.06 + Math.random() * 0.1
+                });
+            }
+        }
+
+        function spawnGoldSparkles(count) {
+            const cx = canvas.width / 2;
+            const cy = canvas.height / 2;
+            const colors = ['#C59B27', '#EAD17C', '#FFFDF9', '#D9822B'];
+            for (let i = 0; i < count; i++) {
+                const angle = Math.random() * Math.PI * 2;
+                const speed = 2.2 + Math.random() * 5.2;
+                sparkles.push({
+                    x: cx,
+                    y: cy,
+                    vx: Math.cos(angle) * speed,
+                    vy: Math.sin(angle) * speed - 2,
+                    size: 3 + Math.random() * 4.5,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    alpha: 1,
+                    rot: Math.random() * Math.PI
+                });
+            }
+        }
+
+        function spawnRosePetals(count) {
+            const colors = ['#9E1B32', '#B8253E', '#D85A7F'];
+            for (let i = 0; i < count; i++) {
+                petals.push({
+                    x: Math.random() * canvas.width,
+                    y: -20 - Math.random() * 140,
+                    vx: (Math.random() - 0.5) * 1.4,
+                    vy: 1.2 + Math.random() * 1.8,
+                    size: 7 + Math.random() * 7,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    rot: Math.random() * Math.PI * 2,
+                    rotSpeed: (Math.random() - 0.5) * 0.04,
+                    sway: Math.random() * Math.PI * 2
+                });
+            }
+        }
+
+        function animateLoop() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            bokeh.forEach(b => {
+                b.y += b.vy;
+                if (b.y < -30) { b.y = canvas.height + 30; b.x = Math.random() * canvas.width; }
+                ctx.beginPath();
+                ctx.arc(b.x, b.y, b.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(197, 155, 39, ${b.alpha})`;
+                ctx.fill();
+            });
+
+            petals.forEach(p => {
+                p.sway += 0.025;
+                p.x += p.vx + Math.sin(p.sway) * 0.6;
+                p.y += p.vy;
+                p.rot += p.rotSpeed;
+                ctx.save();
+                ctx.translate(p.x, p.y);
+                ctx.rotate(p.rot);
+                ctx.fillStyle = p.color;
+                ctx.globalAlpha = 0.85;
+                ctx.beginPath();
+                ctx.ellipse(0, 0, p.size, p.size * 0.62, 0, 0, Math.PI * 2);
+                ctx.fill();
+                ctx.restore();
+            });
+            petals = petals.filter(p => p.y < canvas.height + 30);
+
+            sparkles.forEach(s => {
+                s.x += s.vx;
+                s.y += s.vy;
+                s.vy += 0.09;
+                s.alpha -= 0.015;
+                s.rot += 0.08;
+                ctx.save();
+                ctx.globalAlpha = Math.max(0, s.alpha);
+                ctx.translate(s.x, s.y);
+                ctx.rotate(s.rot);
+                ctx.fillStyle = s.color;
+                ctx.fillRect(-s.size / 2, -s.size / 2, s.size, s.size);
+                ctx.restore();
+            });
+            sparkles = sparkles.filter(s => s.alpha > 0);
+
+            requestAnimationFrame(animateLoop);
+        }
+
+        window.addEventListener('resize', () => {
+            updateScale();
+            resizeCanvas();
+        });
+
+        window.addEventListener('load', () => {
+            loadFromURL();
+            updateScale();
+            resizeCanvas();
+            initBokeh();
+            animateLoop();
+        });
+    </script>
+</body>
+</html>
